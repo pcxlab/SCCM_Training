@@ -1,0 +1,38 @@
+1. Downalod software and keep it in the system.
+	Make sure that file is in MSI format only (format means filename ends with .msi eg chrome.msi vlc.msi format :<filename>.msi )
+	!MSI is easy to work, once done later we go with EXE
+
+2. Copy file to an UNC path (UNC mean Universal Naming Convention or Uniform Naming Convention)
+	!file should be in network location (its prefered)
+	:Follow Nameing Standard and Folder Structure
+
+3. Create Application
+	!Application can have more than 1 Deployment Type
+	!Deployment type can be deployed to more than 1 collection
+	:Follow nameing standard.
+
+4. Create collection
+	!You can create more than 1 collection based on the no of deployemnts to create (Install/Uninstall/Required/Force/Availalbe)
+	:Folow Naming Standard.
+
+5. Create deployment
+	!Applications can have more than 1 deployment
+	:Follow Naming standard.
+
+
+--------------------------------------
+MSI File property:
+>Filename :
+>Company/Author/Developer Name:
+>Appliaction Version:
+
+
+Now MSI later EXE - 11-08-2025 (Keep this in mind please!!!)
+
+
+-----------DO NOT READ Below informations---------------------------------------
+
+EXE File property:
+>All the ifnoramtion from MSI Plus below addtional infroamtion is requried
+>Silent Uninstallation comand:
+>Installed file path:
